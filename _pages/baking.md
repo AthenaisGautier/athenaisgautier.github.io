@@ -14,34 +14,44 @@ redirect_from:
   - /baking/
   - /bakingandwalking/
 gallery_of_sweets:
-  - image_path: assets/images/praline.png
+  - url: /assets/images/praline.png
+    image_path: /assets/images/praline.png
     alt: "Pie picture"
     title: "Tarte au praliné ~ Date, occasion"
-  - image_path: /assets/images/figuier.png
+  - url: /assets/images/figuier.png
+    image_path: /assets/images/figuier.png
     alt: "Slice of cake"
     title: "Entremet figue, lavande ~ Date, occasion"
-  - image_path: /assets/images/galette.png
+  - url: /assets/images/galette.png
+    image_path: /assets/images/galette.png
     alt: "Galette"
     title: "Galette des rois ~ Date, occasion"
-  - image_path: /assets/images/canneles.png
+  - url: /assets/images/canneles.png
+    image_path: /assets/images/canneles.png
     alt: "Cannelés"
     title: "Cannelés ~ Date, occasion"
-  - image_path: /assets/images/figuier2.png
+  - url: /assets/images/figuier2.png
+    image_path: /assets/images/figuier2.png
     alt: "Mini figuier"
     title: "Entremet figue, lavande ~ Date, occasion"
-  - image_path: /assets/images/pain.png
+  - url: /assets/images/pain.png
+    image_path: /assets/images/pain.png
     alt: "Pain au levain"
     title: "Pain au levain ~ Date, occasion"
-  - image_path: /assets/images/praline2.png
+  - url: /assets/images/praline2.png
+    image_path: /assets/images/praline2.png
     alt: "Ganache au praliné"
     title: "Tarte au praliné ~ Date, occasion"
-  - image_path: /assets/images/rhubarbe.png
+  - url: /assets/images/rhubarbe.png
+    image_path: /assets/images/rhubarbe.png
     alt: "Tarte à la rhubarbe"
     title: "Tarte à la rhubarbe ~ Date, occasion"
-  - image_path: /assets/images/rizaulait.png
+  - url: /assets/images/rizaulait.png
+    image_path: /assets/images/rizaulait.png
     alt: "Riz au lait"
     title: "Riz au lait ~ Date, occasion"
-  - image_path: /assets/images/tiramisu.png
+  - url: /assets/images/tiramisu.png
+    image_path: /assets/images/tiramisu.png
     alt: "Tiramisu"
     title: "Tiramisu ~ Date, occasion"
 toc: true
