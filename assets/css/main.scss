@@ -15,7 +15,12 @@ figure.half > a {
 }
 figure.third > a img,
 figure.half > a img {
-  display: block;            /* no gap under the image, so the band sits flush */
+  display: block;
+  margin-bottom: 0;          /* the link ends exactly at the bottom of the photo */
+}
+figure.third > a,
+figure.half > a {
+  margin-bottom: 0.75em;     /* space between rows */
 }
 figure.third > a::after,
 figure.half > a::after {
