@@ -8,35 +8,30 @@ search: false
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
-/* Galerie avec légendes */
-.gallery-captioned {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+/* Gallery: grey band with white caption over the bottom of each image */
+figure.third > a,
+figure.half > a {
+  position: relative;
 }
-.gallery-captioned .gc-item {
-  width: calc(33.333% - 0.5em);   /* 3 par ligne */
-  margin-bottom: 0.75em;
-  display: flex;
-  flex-direction: column;
+figure.third > a img,
+figure.half > a img {
+  display: block;            /* no gap under the image, so the band sits flush */
 }
-.gallery-captioned .gc-item img {
-  width: 100%;
-  aspect-ratio: 1 / 1;            /* vignettes carrées, retirez si vous préférez le format d'origine */
-  object-fit: cover;
-  border-radius: 4px 4px 0 0;
+figure.third > a::after,
+figure.half > a::after {
+  content: attr(title);
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.45);   /* band opacity: 0.3 = lighter, 0.6 = darker */
+  color: #fff;
+  font-size: 0.7em;
+  line-height: 1.3;
+  padding: 0.35em 0.6em;
+  border-radius: 0 0 4px 4px;        /* matches the image's rounded corners */
 }
-.gallery-captioned .gc-caption {
-  background: #f2f3f3;
-  color: #494e52;
-  font-size: 0.75em;
-  text-align: center;
-  padding: 0.4em 0.6em;
-  border-radius: 0 0 4px 4px;
-  flex-grow: 1;                   /* encadrés de même hauteur sur une ligne */
-}
-.gallery-captioned figcaption { width: 100%; }
-
-@media (max-width: 600px) {
-  .gallery-captioned .gc-item { width: calc(50% - 0.5em); }  /* 2 par ligne sur mobile */
+figure.third > a[title=""]::after,
+figure.half > a[title=""]::after {
+  display: none;                     /* no band when an image has no title */
 }
