@@ -54,7 +54,7 @@ gallery_of_sweets:
     image_path: /assets/images/tiramisu.png
     alt: "Tiramisu"
     title: "Tiramisu · August 2022"
-    - url: /assets/images/flan.jpg
+  - url: /assets/images/flan.jpg
     image_path: /assets/images/colombe.jpg
     alt: "Colombe de Pâques"
     title: "Colombe de Pâques · April 2023"
