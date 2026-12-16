@@ -74,8 +74,8 @@ gallery_of_sweets:
     image_path: /assets/images/Cookies.jpeg
     alt: "Cookies noix de pécan"
     title: "Cookies noix de pécan · Thanksgiving, October 2023"
-  - url: /assets/images/canneles3.jpeg
-    image_path: /assets/images/canneles3.jpeg
+  - url: /assets/images/TartePommes.jpeg
+    image_path: /assets/images/TartePommes.jpeg
     alt: "Tarte aux pommes"
     title: "Tarte aux pommes · June 2024"
   - url: /assets/images/FraiseDino.jpeg
@@ -90,10 +90,10 @@ gallery_of_sweets:
     image_path: /assets/images/pralin.jpeg
     alt: "Tarte chocolat praliné"
     title: "Tarte chocolat praliné · Birthday, July 2025"
-  - url: /assets/images/TartePommes.jpeg
-    image_path: /assets/images/TartePommes.jpeg
-    alt: "Tarte aux pommes"
-    title: "Tarte aux pommes · May 2026"
+  - url: /assets/images/canneles3.jpeg
+    image_path: /assets/images/canneles3.jpeg   
+    alt: "Cannelés"
+    title: "Cannelés · November 2026"
   - url: /assets/images/Cinnamon.jpeg
     image_path: /assets/images/Cinnamon.jpeg
     alt: "Cinnamon rolls"
