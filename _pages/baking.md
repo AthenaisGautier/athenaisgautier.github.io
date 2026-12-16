@@ -54,6 +54,18 @@ gallery_of_sweets:
     image_path: /assets/images/tiramisu.png
     alt: "Tiramisu"
     title: "Tiramisu · August 2022"
+  - url: /assets/images/flan.jpg
+    image_path: /assets/images/flan.jpg
+    alt: "Flan pâtissier"
+    title: "Flan pâtissier · October 2023"
+  - url: /assets/images/profiterole.jpg
+    image_path: /assets/images/profiterole.jpg
+    alt: "Profiterole"
+    title: "Profiterole, glace noisette · December 2023"
+  - url: /assets/images/Bourdaloue.jpg
+    image_path: /assets/images/Bourdaloue.jpg
+    alt: "Tarte bourdaloue"
+    title: "Tarte bourdaloue · March 2023"
 toc: true
 toc_label: "I want to read more about:"
 toc_icon: "heart" 
