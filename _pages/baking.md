@@ -54,24 +54,24 @@ gallery_of_sweets:
     image_path: /assets/images/tiramisu.png
     alt: "Tiramisu"
     title: "Tiramisu · August 2022"
-  - url: /assets/images/flan.jpg
-    image_path: /assets/images/colombe.jpg
+  - url: /assets/images/flan.jpeg
+    image_path: /assets/images/colombe.jpeg
     alt: "Colombe de Pâques"
     title: "Colombe de Pâques · April 2023"
-  - url: /assets/images/flan.jpg
-    image_path: /assets/images/flan.jpg
+  - url: /assets/images/flan.jpeg
+    image_path: /assets/images/flan.jpeg
     alt: "Flan pâtissier"
     title: "Flan pâtissier · October 2023"
-  - url: /assets/images/profiterole.jpg
-    image_path: /assets/images/profiterole.jpg
+  - url: /assets/images/profiterole.jpeg
+    image_path: /assets/images/profiterole.jpeg
     alt: "Profiterole"
     title: "Profiterole, glace noisette · December 2023"
   - url: /assets/images/Bourdaloue.jpg
     image_path: /assets/images/Bourdaloue.jpg
     alt: "Tarte bourdaloue"
     title: "Tarte bourdaloue · March 2023"
-  - url: /assets/images/Cookie.jpeg
-    image_path: /assets/images/Cookie.jpeg
+  - url: /assets/images/Cookies.jpeg
+    image_path: /assets/images/Cookies.jpeg
     alt: "Cookies noix de pécan"
     title: "Cookies noix de pécan · Thanksgiving, October 2023"
   - url: /assets/images/canneles3.jpeg
@@ -92,8 +92,8 @@ gallery_of_sweets:
     title: "Tarte chocolat praliné · Birthday, July 2025"
   - url: /assets/images/TartePommes.jpeg
     image_path: /assets/images/TartePommes.jpeg
-    alt: "Cannelés"
-    title: "Cannelés · November 2026"
+    alt: "Tarte aux pommes"
+    title: "Tarte aux pommes · May 2026"
   - url: /assets/images/Cinnamon.jpeg
     image_path: /assets/images/Cinnamon.jpeg
     alt: "Cinnamon rolls"
