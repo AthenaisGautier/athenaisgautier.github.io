@@ -17,7 +17,7 @@ gallery_of_sweets:
   - url: /assets/images/praline.png
     image_path: /assets/images/praline.png
     alt: "Pie picture"
-    title: "Tarte au praliné ~ Date, occasion"
+    title: "Tarte au praliné ~ March 2022"
   - url: /assets/images/figuier.png
     image_path: /assets/images/figuier.png
     alt: "Slice of cake"
@@ -26,14 +26,14 @@ gallery_of_sweets:
     image_path: /assets/images/galette.png
     alt: "Galette"
     title: "Galette des rois ~ Date, occasion"
-  - url: /assets/images/canneles.png
+  - url: https://frontiersgp-bern2022.github.io/
     image_path: /assets/images/canneles.png
     alt: "Cannelés"
-    title: "Cannelés ~ Date, occasion"
+    title: "Cannelés · Current Frontiers in GPs, Bern, Aug. 2022 ↗"
   - url: /assets/images/figuier2.png
     image_path: /assets/images/figuier2.png
     alt: "Mini figuier"
-    title: "Entremet figue, lavande ~ Date, occasion"
+    title: "Entremet figue lavande ~ August 2022"
   - url: /assets/images/pain.png
     image_path: /assets/images/pain.png
     alt: "Pain au levain"
@@ -53,7 +53,7 @@ gallery_of_sweets:
   - url: /assets/images/tiramisu.png
     image_path: /assets/images/tiramisu.png
     alt: "Tiramisu"
-    title: "Tiramisu ~ Date, occasion"
+    title: "Tiramisu ~ August 2022"
 toc: true
 toc_label: "I want to read more about:"
 toc_icon: "heart" 
