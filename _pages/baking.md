@@ -58,8 +58,8 @@ gallery_of_sweets:
     image_path: /assets/images/colombe.jpeg
     alt: "Colombe de Pâques"
     title: "Colombe de Pâques · April 2023"
-  - url: /assets/images/flan.jpeg
-    image_path: /assets/images/flan.jpeg
+  - url: /assets/images/Flan.jpg
+    image_path: /assets/images/Flan.jpg
     alt: "Flan pâtissier"
     title: "Flan pâtissier · October 2023"
   - url: /assets/images/profiterole.jpeg
