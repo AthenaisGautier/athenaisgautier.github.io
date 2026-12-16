@@ -12,15 +12,16 @@ search: false
 figure.third > a,
 figure.half > a {
   position: relative;
+  margin-bottom: 0.75em;     /* space between rows */
 }
 figure.third > a img,
 figure.half > a img {
   display: block;
   margin-bottom: 0;          /* the link ends exactly at the bottom of the photo */
-}
-figure.third > a,
-figure.half > a {
-  margin-bottom: 0.75em;     /* space between rows */
+  width: 100%;
+  aspect-ratio: 1 / 1;       /* same frame for every photo; 4 / 3 = landscape */
+  object-fit: cover;         /* crops the edges instead of stretching */
+  object-position: center;
 }
 figure.third > a::after,
 figure.half > a::after {
