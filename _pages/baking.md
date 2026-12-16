@@ -62,8 +62,8 @@ gallery_of_sweets:
     image_path: /assets/images/Flan.jpg
     alt: "Flan pâtissier"
     title: "Flan pâtissier · October 2023"
-  - url: /assets/images/profiterole.jpg
-    image_path: /assets/images/profiterole.jpg
+  - url: /assets/images/Profiterole.jpeg
+    image_path: /assets/images/Profiterole.jpeg
     alt: "Profiterole"
     title: "Profiterole, glace noisette · December 2023"
   - url: /assets/images/Bourdaloue.jpg
